@@ -1,0 +1,32 @@
+{
+  "name": "test-ui-testcafe",
+  "private": true,
+  "version": "1.0.0",
+  "description": "End-to-end tests of the Runlist web UI in TestCafe (Chrome), from design-system-runlist/UI-Test-Design.md. Dev only.",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "test": "testcafe",
+    "test:headed": "testcafe --headed",
+    "lint": "eslint .",
+    "format": "prettier . --write",
+    "format:check": "prettier . --check",
+    "coverage": "node scripts/coverage.js",
+    "report": "npx --yes allure@3 generate reports/allure-results"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@testing-library/dom": "^10.4.2",
+    "allure-js-commons": "^3.15.0",
+    "axe-core": "^4.14.1",
+    "dotenv": "^18.0.10",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "globals": "^17.14.0",
+    "prettier": "^3.10.1",
+    "testcafe": "^3.7.8",
+    "testcafe-reporter-allure": "^3.15.0"
+  }
+}

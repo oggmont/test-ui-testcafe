@@ -1,0 +1,5 @@
+node_modules
+reports
+stack
+package-lock.json
+docs/COVERAGE.md

@@ -76,7 +76,7 @@ make sweep           # delete leftover test users (t<6 hex>.*) of a run that was
 
 ## What a run leaves behind
 
-Nothing. The run signs up five fixture users (`t<run>.owner`, `.fan`, `.stranger`, `.editor`, `.viewer`) and deletes them at the end; each test deletes the users it created (`t<run>.f<n>`, and accounts made through the Sign up form), passed or failed. `DELETE /me` cascades to their playlists, favorites and sessions, so playlists don't need their own cleanup. The seed (`oscargm` and his playlists) is never changed. If a run is killed (Ctrl+C twice, a closed terminal), `make sweep` deletes what it left; don't sweep while another suite (the API tests use the same `t<hex>.` prefix) is running.
+Nothing. The run signs up five fixture users (`t<run>.owner`, `.fan`, `.stranger`, `.editor`, `.viewer`) and deletes them at the end; each test deletes the users it created (`t<run>.f<n>`, and accounts made through the Sign up form), passed or failed. `DELETE /me` cascades to their playlists, favorites and sessions, so playlists don't need their own cleanup. The seed (the admin and their playlists) is never changed. If a run is killed (Ctrl+C twice, a closed terminal), `make sweep` deletes what it left; don't sweep while another suite (the API tests use the same `t<hex>.` prefix) is running.
 
 ## Reports
 

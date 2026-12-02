@@ -10,7 +10,7 @@ const path = require('node:path');
 
 require('dotenv').config({ path: path.join(__dirname, '..', '.env'), quiet: true });
 
-/** Hosts that can only be the local dev stack. host.docker.internal: `act` reaching this Mac. */
+/** Hosts that can only be the local dev stack. host.docker.internal: `act` reaching the host machine. */
 const DEV_HOSTS = new Set([
   'localhost',
   '127.0.0.1',

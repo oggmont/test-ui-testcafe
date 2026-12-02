@@ -119,7 +119,7 @@ gh run download --name reports                                 # the Allure repo
 8. Fails the job if a test failed (known UI differences excepted, unless `fail_on_known_issues`) or a known difference now passes.
 9. Removes the containers and volumes.
 
-**prod is never reached.** The job has no cloud credentials, the URLs are fixed to `localhost`, and the suite and `dev-stack.sh` refuse any other host. The design's prod (GCP project `runlist-514701`) isn't mentioned anywhere it could be used.
+**prod is never reached.** The job has no cloud credentials, the URLs are fixed to `localhost`, and the suite and `dev-stack.sh` refuse any other host. No deployed URL appears anywhere it could be used.
 
 **Free tier.** One job on a standard GitHub-hosted runner, about 15–25 minutes for everything (less with a selection); caches and a 14-day artifact are well inside the free limits. Free for a public repository; a private one uses the account's monthly free minutes (2,000 on GitHub Free). Nothing else is billed: no paid actions, no external services.
 

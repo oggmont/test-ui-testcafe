@@ -73,7 +73,7 @@ it('UT-FAV-03-H1', 'Favorite', async (t) => {
 
 ## What the tests found
 
-Six places where the build differs from the design, each described in [docs/FINDINGS.md](docs/FINDINGS.md) with the cause in the code and a proposed fix: Login doesn't focus the first empty field (F-01); the _Log in to favorite_ dialog stays open over the Login page (F-02); a rename under an open _Edit details_ isn't detected, because the API's `version` counts track changes only, a disagreement between the two designs (F-03); the _Account menu_ button's name doesn't contain its visible initials (F-04); some avatar colors fail contrast (F-05); and closing a dialog doesn't return focus to what opened it (F-06). Their tests keep asserting the design and are reported as known issues.
+The suite asserts the design, so where the UI differs a test fails on purpose and is marked as a known issue instead of being bent to the build. It found seven such differences, each written up in [docs/FINDINGS.md](docs/FINDINGS.md) with the cause in the code and a proposed fix: focus after an empty Login, the _Log in to favorite_ dialog left open over Login, the account button's accessible name, avatar contrast, focus after closing a dialog and a reload loop after a deploy have been fixed in the UI. One is still open (F-03): a rename made while _Edit details_ is open isn't detected, because the API's playlist `version` only counts track changes, a disagreement between the two designs.
 
 ## Layout
 

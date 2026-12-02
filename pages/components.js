@@ -17,7 +17,8 @@ class Header {
     this.home = L.link('Runlist, Home');
     this.nav = L.role('navigation', { name: 'Main' });
     this.newPlaylist = L.button('New playlist');
-    this.accountMenu = L.button('Account menu');
+    // "Account menu, AG": the name also holds the initials it shows (UI-Design.md D-17).
+    this.accountMenu = L.button(/^Account menu/);
     this.menu = L.role('menu');
     this.menuLabel = L.testId('account-menu-label');
     this.myProfile = L.menuItem('My profile');

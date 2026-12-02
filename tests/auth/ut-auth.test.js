@@ -92,7 +92,7 @@ it('UT-AUTH-01-I3', "Username field doesn't auto-capitalize", { priority: 'p3' }
   await t.expect(login.username.getAttribute('spellcheck')).eql('false');
 });
 
-it('UT-AUTH-01-E1', 'Both empty', { knownIssue: 'F-01' }, async (t) => {
+it('UT-AUTH-01-E1', 'Both empty', async (t) => {
   await login.open();
   await t.click(login.submit);
   await t.expect(login.usernameError.innerText).eql('Enter your username or email.');

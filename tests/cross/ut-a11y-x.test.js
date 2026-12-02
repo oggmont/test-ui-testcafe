@@ -49,10 +49,7 @@ fixture('UT-A11Y-01 Accessibility smoke').page(`${env.UI_URL}/login`).clientScri
 let it = cases();
 
 for (const screen of SCREENS) {
-  // Signed in, the header's Account menu button fails axe's label-in-name rule (F-04), and avatar
-  // colors fail contrast for some usernames (F-05).
-  const knownIssue = screen.who === 'anon' ? undefined : 'F-04';
-  it('UT-A11Y-01-H1', 'No serious violations', { suffix: screen.name, knownIssue }, async (t) => {
+  it('UT-A11Y-01-H1', 'No serious violations', { suffix: screen.name }, async (t) => {
     await openScreen(t, screen);
     const violations = await seriousViolations(t, screen.name);
     await t.expect(violations).eql([], describe(violations));
@@ -121,7 +118,7 @@ it('UT-A11Y-01-H2', 'Hearts are named toggles', async (t) => {
   }
 });
 
-it('UT-A11Y-01-H3', 'Dialogs trap and return focus', { knownIssue: 'F-06' }, async (t) => {
+it('UT-A11Y-01-H3', 'Dialogs trap and return focus', async (t) => {
   await S.fastLogin(t, await fresh(t), '/');
   await t.expect(new HomePage().greeting.exists).ok();
   // A keyboard user: focus New playlist, open it with Enter.

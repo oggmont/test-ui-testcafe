@@ -213,7 +213,7 @@ it('UT-PL-03-U1', 'Favorite asks to log in', async (t) => {
   await t.expect(prompt.logIn.exists).ok();
 });
 
-it('UT-PL-03-U2', 'Log in comes back here', { knownIssue: 'F-02' }, async (t) => {
+it('UT-PL-03-U2', 'Log in comes back here', async (t) => {
   const me = await fresh(t);
   const id = data().pl.public.id;
   await page.open(id);
